@@ -1,0 +1,160 @@
+:root {
+	--color-white: #ffffff;
+	--color-grey-500: #4d4f62;
+	--color-grey-400: #6a7178;
+	--color-red: #ea5454;
+	--color-cyan: #44d3d2;
+	--color-blue: #549ef2;
+	--color-orange: #fcae4a;
+}
+
+html {
+	font-family: 'Poppins', sans-serif;
+	color: var(--color-grey-500);
+}
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	width: 100dvw;
+	height: 100dvh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.main_container {
+	margin: 56px 30px;
+	display: flex;
+	flex-direction: column;
+	gap: 4.625rem;
+}
+
+.main_title_cont {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.main_title_cont p {
+	font-size: 0.9375rem;
+	font-weight: 400;
+	letter-spacing: 0.104px;
+	text-align: center;
+	margin: 0 30px;
+}
+
+.titles {
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+}
+
+.titles h1 {
+	font-size: 2.25rem;
+	font-weight: 275;
+	letter-spacing: 0.25px;
+}
+.titles h2 {
+	font-size: 2.25rem;
+	font-weight: 600;
+	letter-spacing: 0.25px;
+}
+
+.card_wrapper {
+	display: flex;
+	gap: 2rem;
+	margin: 0 40px;
+}
+
+.wrapper_1st_section {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.wrapper_2nd_section {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.wrapper_3rd_section {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.content_cont {
+	max-width: 350px;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	background-color: var(--color-white);
+	padding: 2rem;
+	box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.5);
+	border-radius: 0.5rem;
+}
+
+.cyanbord {
+	border-top: 4px solid var(--color-cyan);
+}
+
+.redbord {
+	border-top: 4px solid var(--color-red);
+}
+
+.yellowbord {
+	border-top: 4px solid var(--color-orange);
+}
+
+.bluebord {
+	border-top: 4px solid var(--color-blue);
+}
+
+.content_cont img {
+	width: 64px;
+	align-self: flex-end;
+}
+
+.content_text {
+	display: flex;
+	flex-direction: column;
+	gap: 0.375rem;
+}
+
+.content_text h3 {
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+.content_text p {
+	font-size: 0.8125rem;
+	font-weight: 400;
+	letter-spacing: 0.09px;
+}
+
+@media screen and (max-width: 870px) {
+	body {
+		align-items: flex-start;
+	}
+
+	.card_wrapper {
+		flex-direction: column;
+	}
+
+	.wrapper_2nd_section {
+		flex-direction: row;
+	}
+}
+
+@media screen and (max-width: 650px) {
+	.wrapper_2nd_section {
+		flex-direction: column;
+		align-items: center;
+	}
+}
